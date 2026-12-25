@@ -8,6 +8,10 @@ A small open-source Streamlit app for **hypothetical AI-spend scenarios**, not c
 
 *Example inputs only. Screenshot is automated browser evidence, not a validated customer outcome.*
 
+## Repository status — 25 December 2026
+
+Default-branch source reviewed at [`fbebe91d9cdd`](https://github.com/damunozx123-debug/ai-certainty-calculator/commit/fbebe91d9cddd07d76abd0b243407afdb7c5e1b2). Recorded push CI: [Test and screenshot scenario](https://github.com/damunozx123-debug/ai-certainty-calculator/actions/runs/41768257096) — success. The offline single-file calculator and parity tests are merged. Screenshot-workflow hardening is pending separately in [draft PR #3](../../pull/3); current CI does not establish an independent billing audit.
+
 ## Zero-install offline app (recommended for customers)
 
 **[Download the standalone HTML file](web/index.html)** from the repository (use GitHub's Raw or Download raw file option), then open it in a modern browser. All styling and calculations are embedded in that one file. No Python, npm, terminal, internet connection after download, or ZIP extraction is needed. It matches the existing `calculator.py` formulas and clearly labels every number as hypothetical.
